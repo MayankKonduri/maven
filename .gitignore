@@ -1,0 +1,5 @@
+# Debug pictures the programs save while running
+debug_*.jpg
+
+__pycache__/
+*.pyc
