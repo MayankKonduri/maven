@@ -26,7 +26,7 @@
 
 MAVEN is a local companion web app for pairing with a MAVEN hardware device on the same WiFi network. It discovers MAVEN devices on the LAN, pairs with a device in pairing mode, learns and sends TV remote IR commands, and shows camera and microphone status from companion services running on the device.
 
-This repository contains **only the Flask companion app**. The Raspberry Pi services it talks to — `pi_server.py`, `camera_server.py`, and `microphone_server.py` — live in the [MAVEN device repository](https://github.com/MayankKonduri/MAVEN) and run separately on the hardware.
+This folder contains **only the Flask companion app**. The Raspberry Pi services it talks to — `pi_server.py`, `camera_server.py`, and `microphone_server.py` — are in the [main MAVEN folder](../readme.md) and run separately on the hardware.
 
 <table>
 <tr>
@@ -108,12 +108,6 @@ MAVEN has two runtime sides: the **companion host** (your laptop or a local serv
 ├── test_app.py                     # unittest suite — health, pairing, rebind, proxy auth
 ├── requirements.txt                # Python runtime dependencies
 ├── Procfile                        # Gunicorn process definition
-├── models/                         # ONNX model assets kept with the app
-│   ├── yolov8n.onnx
-│   ├── hand_yolov8n.onnx
-│   └── handpose_estimation.onnx
-├── debug_camera_assistant.jpg      # camera/debug reference images
-├── debug_camera_assistant_stable.jpg
 └── docs/
     └── ARCHITECTURE.md             # runtime architecture and operational notes
 ```

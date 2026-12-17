@@ -72,6 +72,7 @@ maven/
 │   ├── hand_yolov8n.onnx        # hand detection        (~12 MB)
 │   └── handpose_estimation.onnx # 21-point landmarks    (~4 MB)
 │
+├── app/                         # phone app for setup and control
 ├── docs/                        # this page and the README pictures
 │
 ├── TV_Control_Original/         # standalone prototypes (pre-integration)

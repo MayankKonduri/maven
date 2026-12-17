@@ -50,6 +50,14 @@ MAVEN learns the signals from your own remote, so it can work with most TVs that
 |---|---|
 | <img src="docs/breadboard.jpg" width="460" alt="A Raspberry Pi with a camera, connected by loose wires to a breadboard with lights and infrared parts"> | <p align="center"><img src="docs/circuit-board.jpg" width="225" alt="The bare green circuit board, labeled MAVEN v2.0"></p> |
 
+## The phone app
+
+Set MAVEN up from your phone. The app finds MAVEN on your Wi-Fi, learns the buttons from your TV remote, and can send them too. It opens in your phone's browser, so there's nothing to install on the phone.
+
+| Connect | Teach it your remote |
+|---|---|
+| <img src="docs/app-connect.jpg" width="250" alt="The app showing MAVEN found, with a Connect button"> | <img src="docs/app-buttons.jpg" width="250" alt="The app connected to MAVEN, listing power, volume up, volume down and mute buttons that can be learned"> |
+
 ## What you need
 
 - A Raspberry Pi with its camera module
@@ -82,6 +90,17 @@ python3 camera_assistant.py    # gestures
 ```
 
 Open `http://<your-pi-address>:5000` in a browser to teach MAVEN the buttons on your remote.
+
+**To use the phone app instead,** run it on a computer on the same Wi-Fi:
+
+```bash
+git clone https://github.com/MayankKonduri/maven.git
+cd maven/app
+pip install -r requirements.txt
+python app.py
+```
+
+Open `http://<your-computer-address>:8080` on your phone, then hold MAVEN's button for 5 seconds to pair. The [app guide](app/README.md) has the details.
 
 > **Use it on a home network you trust.** The live camera and microphone pages have no password, so anyone on the same network can open them.
 
