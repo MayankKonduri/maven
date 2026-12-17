@@ -4,10 +4,14 @@
 
 MAVEN runs on a Raspberry Pi near your TV. It listens for commands, watches for hand signs, and sends the TV the same infrared signals your remote does. It understands speech and gestures on the Pi itself, so your voice and video aren't sent to the cloud.
 
+I built it to help people who find small remote buttons hard to press, for example because of Parkinson's disease or arthritis.
+
 <p align="center">
-  <img src="docs/hand-tracking.png" width="420" alt="An open hand with MAVEN's 21 numbered tracking points drawn on the fingers, palm and wrist">
+  <img src="docs/maven-device.jpg" width="640" alt="The finished MAVEN: a green circuit board with status lights and an infrared sensor, mounted on a Raspberry Pi with a camera cable and a small USB microphone">
 </p>
-<p align="center"><sub>MAVEN tracks 21 points on your hand to recognize the gesture.</sub></p>
+<p align="center"><sub>The finished MAVEN: a custom circuit board on top of a Raspberry Pi.</sub></p>
+
+**[See the full presentation (PDF)](docs/MAVEN-Presentation-Summer-2026.pdf)**
 
 ## What you can do
 
@@ -22,7 +26,16 @@ MAVEN runs on a Raspberry Pi near your TV. It listens for commands, watches for 
 
 After you say "Maven", a green light shows that it's listening. It keeps taking commands for 5 minutes, or until you say "bye". For gestures, hold your hand still for about 2 seconds.
 
+<p align="center">
+  <img src="docs/hand-tracking.png" width="420" alt="An open hand with MAVEN's 21 numbered tracking points drawn on the fingers, palm and wrist">
+</p>
+<p align="center"><sub>MAVEN tracks 21 points on your hand to recognize the gesture.</sub></p>
+
 ## How it works
+
+<p align="center">
+  <img src="docs/workflow.jpg" width="720" alt="Three steps. 1, initial setup: connect to MAVEN, learn the TV remote's infrared signals and store them locally. 2, user input: the camera detects gestures, the microphone captures voice and AI determines intent. 3, TV control: retrieve the saved command, send the infrared signal and the TV executes the action">
+</p>
 
 1. **Listen and watch.** A microphone and a camera pick up what you say and do.
 2. **Understand.** Small AI models on the Pi turn speech into text and find your hand.
@@ -30,6 +43,12 @@ After you say "Maven", a green light shows that it's listening. It keeps taking 
 4. **Send.** An infrared light sends that button's signal to the TV.
 
 MAVEN learns the signals from your own remote, so it can work with most TVs that use an infrared remote.
+
+## From breadboard to circuit board
+
+| First version, wired by hand | The circuit board I designed |
+|---|---|
+| <img src="docs/breadboard.jpg" width="460" alt="A Raspberry Pi with a camera, connected by loose wires to a breadboard with lights and infrared parts"> | <p align="center"><img src="docs/circuit-board.jpg" width="225" alt="The bare green circuit board, labeled MAVEN v2.0"></p> |
 
 ## What you need
 
